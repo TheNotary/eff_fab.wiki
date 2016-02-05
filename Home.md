@@ -8,6 +8,8 @@ Rails is a framework that allows fairly strong separation of duties.  You can hi
 
 There's going to be overlap of course.  And often in practice, a full stack dev will just do everything (the db spot rarely takes much time,).  In our case, we might split up frontend work with backend, or just divide the logic stuff up and share the responsibility of styling as that it can sometimes be an unloved responsibility.  
 
-* [Rails to a Frontend Dev](https://github.com/TheNotary/eff_fab/wiki/Jumping-Right-In)
-* [Where Front End Stuff Goes](https://github.com/TheNotary/eff_fab/wiki/Where-Front-End-Stuff-Goes)
-* [Advanced Re-Usable Front End](https://github.com/TheNotary/eff_fab/wiki/Advanced-Re-usable-Frontend)
+* [Planning Rails Apps](https://github.com/TheNotary/eff_fab/wiki/Planning-Rails-Apps)
+* [Rails on the Backend](https://github.com/TheNotary/eff_fab/wiki/Rails-on-the-Backend)
+* [Rails on the Frontend](https://github.com/TheNotary/eff_fab/wiki/Rails-on-the-Frontend)
+
+
