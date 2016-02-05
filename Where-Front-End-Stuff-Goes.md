@@ -9,25 +9,28 @@ As a quick teaser:
 
 `app/assets/stylesheets`
 
-You can use any css transpilable language you want, just let me know and I'll rig the rails app up so it can be used.  
-I think `scss` is preferred by EFF's webdevs?
+You can use any css transpilable language you want, just let me know and I'll rig the rails app up so it can be used.  I think `scss` is preferred by EFF's webdevs?
 
 
 ### No page specific CSS optimizing needed!
 
-Ideally a rails app will work similarly to single page applications which have all the .css and .js data downloaded in one big hit.  
-Though this slightly (very slightly) degrades the initial visit to a web page, 
+Ideally a rails app will work similarly to single page applications which have all the .css and .js data downloaded in one big hit.  Though this slightly (very slightly) degrades the initial visit to a web page, 
 it massively (massively) improves the browsing experience for users as they navigate our app.  
 
 
 ### Manifest Files
 
-The file `app/assets/stylesheets/application.css.scss` is a manifest file.  
-It's basically a file where you *link in* a whole bunch of other css partials to form the single .css file you want the user's browser to pull in.  
-It's syntax is really basic.  
+The file `app/assets/stylesheets/application.css.scss` is a manifest file.  It's basically a file where you *link in* a whole bunch of other css partials to form the single .css file you want the user's browser to pull in.  It's syntax is really simple, though kind of odd because things that look like commented out code are actually declarations.  
 
 ```
+// Below is how you import code from a single file relative to /app/assets/javascripts
+//= require application/social-buttons
 
+// The below code looks in a rails-assets gem included in Gemfile
+//= require jquery
+
+// Below imports all files in a directory
+//= require_tree ./application
 ```
 
 
