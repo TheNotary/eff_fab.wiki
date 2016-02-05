@@ -38,5 +38,12 @@ Command Breakdown
 - `message:text` this command makes a database column in our `messages` table (created by that name automatically via the command) and set's the data type of the column to text.  
 
 
+##### Files created
 
+- `app/models/message.rb`
+- `config/routes.rb << "resources :messages"`
+- `app/controllers/messages_controller.rb`
+- `app/views/messages/*`
+
+Ask me about these.  
 
