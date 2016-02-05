@@ -1,4 +1,4 @@
-This document is meant to serve as a way of enabling a Frontend specialist (html, css, js, some templating exp) to work on a rails app confidently.  
+This document is meant to describe the Frontend responsibilities of a rails app (html, css, js, some templating exp).  
 
 Overall, the front end won't need to know too many of those obtuse framework details inherent of web 2.0 software frameworks; you'll find working on this rails app mostly familiar and fun.  
 
