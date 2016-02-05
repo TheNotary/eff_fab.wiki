@@ -13,5 +13,10 @@ Often, in the real world, a full stack dev will just do everything.
 In our case, I'll be doing the db stuff as well as the app's backend logic.  
 I'll make sure the front end team has access to all the content/ data that needs to be presented in the views.  
 
-Overall, the front end won't need to know too many of those obtuse framework details enherent of web 2.0 software frameworks; 
+Overall, the front end won't need to know too many of those obtuse framework details inherent of web 2.0 software frameworks; 
 you'll find working on this rails app mostly familiar and fun.  
+
+* [Jump Right In](https://github.com/TheNotary/eff_fab/wiki/Jumping-Right-In)
+* []()
+* []()
+
