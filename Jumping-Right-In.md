@@ -1,5 +1,3 @@
-# Jumping Right In
-
 When you first pull down a rails app, you'll need to run a couple of commands before you can actually start the server.  
 
 ## Start up Steps
