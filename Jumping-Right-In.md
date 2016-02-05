@@ -38,3 +38,9 @@ For routes other than the '/' special case, for instance, a route definition for
 ```
 
 And so the `snakes_controller.rb` file would be looked up, and eventually the `why_did_it_have_to_be_snakes.html.erb` file would be processed and send the markup to the user's browser.  
+
+So if you really needed to create a new page within a rails app, you could create/ append to the below template of files knowing the information I articulated above:
+
+* `config/routes.rb`
+* `app/controllers/FOO_controller.rb`
+* `app/views/FOO/BAR.html.erb`
