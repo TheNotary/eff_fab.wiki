@@ -18,4 +18,4 @@ you'll find working on this rails app mostly familiar and fun.
 
 * [Jump Right In](https://github.com/TheNotary/eff_fab/wiki/Jumping-Right-In)
 * [Where Front End Stuff Goes](https://github.com/TheNotary/eff_fab/wiki/Where-Front-End-Stuff-Goes)
-
+* [Advanced Re-Usable Front End](https://github.com/TheNotary/eff_fab/wiki/Advanced-Re-usable-Front-End)
