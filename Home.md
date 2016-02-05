@@ -12,3 +12,13 @@ There's going to be overlap of course.  And often in practice, a full stack dev 
 * [Rails on the Frontend](https://github.com/TheNotary/eff_fab/wiki/Rails-on-the-Frontend)
 
 
+
+
+## Important Folders
+
+- `db/migrate` holds the database definition
+- `app/models`
+- `app/controllers`
+- `app/views`
+
+
