@@ -22,6 +22,13 @@ There's going to be overlap of course.  And often in practice, a full stack dev 
 - `app/controllers` initiates logic for URL routes and connects derrived data to the view
 - `app/views` HTML markup (similar to php) is defined here
 
+## (Basic) Code generators
+- `rails generate controller MyController about_page`
+- `rails generate model MyController`
+- `rails generate migration MyController`
+- `rails generate scaffold MyController message:text is_good:boolean high_score:integer`
+- `rails destroy scaffold MyController`
+
 
 ## (Basic) ALL the Important Commands
 
@@ -29,11 +36,12 @@ There's going to be overlap of course.  And often in practice, a full stack dev 
 - `rails console` Boots app & gives a console to test code in or inspect database
 - `rails db` Starts the database so you can run yucky SQL code manually if you'd want
 
+#### Db Stuff
 - `rake db:create` Creates the database (needed for Postgresql I think)
 - `rake db:migrate` Runs any new database scripts against the database server
 - `rake db:migrate:status` Shows what database migrations have and haven't been run
 - `rake db:drop` Delete the whole database so you can start over
-- ``
+
 
 ## (Advanced) All the important configuration zones
 
