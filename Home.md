@@ -14,11 +14,12 @@ There's going to be overlap of course.  And often in practice, a full stack dev 
 
 
 
-## Important Folders
+## Important Folders/ file
 
 - `db/migrate` holds the database definition
-- `app/models`
-- `app/controllers`
-- `app/views`
+- `config/routes.rb` points a url to an controller+action
+- `app/models` defines programming objects (as classes) for database records
+- `app/controllers` initiates logic for URL routes and connects derrived data to the view
+- `app/views` HTML markup (similar to php) is defined here
 
 
