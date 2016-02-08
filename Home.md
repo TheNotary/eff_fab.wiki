@@ -14,7 +14,7 @@ There's going to be overlap of course.  And often in practice, a full stack dev 
 
 
 
-## Important Folders/ file
+## (Basic) Important Folders/ file
 
 - `db/migrate` holds the database definition
 - `config/routes.rb` points a url to an controller+action
@@ -23,3 +23,31 @@ There's going to be overlap of course.  And often in practice, a full stack dev 
 - `app/views` HTML markup (similar to php) is defined here
 
 
+## (Basic) ALL the Important Commands
+
+- `rails server` Starts the webserver on port 3000
+- `rails console` Boots the rails app and gives you a console to test code in or query the database from ActiveRecord
+- `rails db` Starts the database so you can run yucky SQL code manually if you'd want
+
+- `rake db:create` Creates the database (needed for Postgresql I think)
+- `rake db:migrate` Runs any database scripts against the database server that haven't been run yet
+- `rake db:migrate:status` Shows what database migrations have and haven't been run
+- `rake db:drop` Delete the whole database so you can start over
+- ``
+
+## (Advanced) All the important configuration zones
+
+- `Gemfile` Specify the 3rd party dependencies used in the app here
+- `config/database.yml` Define the database information here
+- `config/environments/*.rb` 
+- `config/initializers/*` 
+
+
+## (Advanced) All the places for test files
+
+- `Rakefile` Config file for setting up testing "rake tasks"
+- `spec/spec_helper.rb` Rspec's unit test configuration file
+- `spec/rails_helper.rb` Another rspec config file
+- `spec/factories/*.rb` Factory/ Fixture definitions for easily generating mock test data
+- `features/env.rb` Cucumber's configuration file
+- `features/**/*` Cucumber's functional test locations
