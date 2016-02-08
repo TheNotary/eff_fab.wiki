@@ -26,11 +26,11 @@ There's going to be overlap of course.  And often in practice, a full stack dev 
 ## (Basic) ALL the Important Commands
 
 - `rails server` Starts the webserver on port 3000
-- `rails console` Boots the rails app and gives you a console to test code in or query the database from ActiveRecord
+- `rails console` Boots app & gives a console to test code in or inspect database
 - `rails db` Starts the database so you can run yucky SQL code manually if you'd want
 
 - `rake db:create` Creates the database (needed for Postgresql I think)
-- `rake db:migrate` Runs any database scripts against the database server that haven't been run yet
+- `rake db:migrate` Runs any new database scripts against the database server
 - `rake db:migrate:status` Shows what database migrations have and haven't been run
 - `rake db:drop` Delete the whole database so you can start over
 - ``
