@@ -1,8 +1,10 @@
-References:  
+####References
+
 * Tenderlove
   * https://tenderlovemaking.com/2016/02/05/i-am-a-puts-debuggerer.html?utm_source=rubyweekly&utm_medium=email
 
 
+####Cheat Codes
 
 * Print Call Stack
   * `caller`
