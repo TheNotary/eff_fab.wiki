@@ -12,6 +12,7 @@ class Warrior < ActiveRecord::Base
   # the warrior parent.  Really handy, especially for views so everything can
   # be updated at the same time!
   accepts_nested_attributes_for :items, reject_if: :all_blank, :allow_destroy => true
+
 end
 ```
 
