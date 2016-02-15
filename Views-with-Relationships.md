@@ -6,6 +6,7 @@ Getting relationships configured correctly to work with the views is a serious p
 * Within the edit form, use a `f.fields_for :items do |item_fields|` loop (see ref)
 * White list the new nested attributes in the parent's controller
 * Make sure the model will `accept_nested_attributes_for :items`
+* Make sure you do `@warrior.items.build` in the controller so an empty item form appears on the edit view 
 * Guhhh... what a pain...
 
 A view might work like below:
