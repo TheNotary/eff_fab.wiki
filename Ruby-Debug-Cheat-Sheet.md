@@ -6,6 +6,9 @@
 
 ####Cheat Codes
 
+
+* Place a breakpoint somewhere in your code
+  * `binding.pry`
 * Print Call Stack
   * `caller`
 * Find the class of an object
