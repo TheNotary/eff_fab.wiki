@@ -11,7 +11,7 @@ There's going to be overlap of course.  And often in practice, a full stack dev 
 * [Rails on the Backend](https://github.com/TheNotary/eff_fab/wiki/Rails-on-the-Backend)
 * [Rails on the Frontend](https://github.com/TheNotary/eff_fab/wiki/Rails-on-the-Frontend)
 * [Testing Rails](https://github.com/TheNotary/eff_fab/wiki/testing-rails)
-* [Pairing with Rails](https://github.com/TheNotary/eff_fab/wiki/pairing-with-rails)
+* [Teams and Rails Devs](https://github.com/TheNotary/eff_fab/wiki/Teams-and-Rails-Devs)
 * [Ruby Debug Cheatsheet](https://github.com/TheNotary/eff_fab/wiki/Ruby-Debug-Cheat-Sheet)
 
 # Rails Cheatsheet
