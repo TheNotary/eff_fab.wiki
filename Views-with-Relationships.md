@@ -1,4 +1,4 @@
-#### References:
+##### References:
 http://apidock.com/rails/ActionView/Helpers/FormHelper/fields_for
 
 Getting relationships configured correctly to work with the views is a serious pain.  The gist of it is to take care of the following critical points:
