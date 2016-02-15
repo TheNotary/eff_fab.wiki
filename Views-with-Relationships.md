@@ -1,4 +1,9 @@
-Getting relationships configured correctly to work with the views is a serious pain.  
+#### References:
+http://apidock.com/rails/ActionView/Helpers/FormHelper/fields_for
+
+Getting relationships configured correctly to work with the views is a serious pain.  The gist of it is to take care of the following critical points:
+
+* Within the edit form, include `@warrior.items.each do |x|`
 
 A view might work like below:
 
