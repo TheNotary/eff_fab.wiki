@@ -9,8 +9,8 @@ class Warrior < ActiveRecord::Base
   has_many :items   
 
   # This is optional and just allows you to update the item children through
-  # the warrior parent.  Really handy, especially for views so everything can!
-  # be updated at the same time.  
+  # the warrior parent.  Really handy, especially for views so everything can
+  # be updated at the same time!
   accepts_nested_attributes_for :items, reject_if: :all_blank, :allow_destroy => true
 end
 ```
