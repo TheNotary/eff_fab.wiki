@@ -2,9 +2,7 @@ The rails community agreed that rspec is the gem to use for unit testing your ap
 
 #### What do you need to test?
 
-Every method you define in your models should have at least one test.  It should be written at about the time you decide it should exist.  
+Every method you define in your models should have at least one **model test** associated with it.  It should be written at about the time you decide it should exist, though writing it before hand isn't always practical in rails apps.  
 
-Don't write controller tests, write integration tests instead.  They're getting rid of controller tests in rails 5 anyway.  
-
-Integration tests should be written for creating, deleting, viewing and updating resources.  If your functionality is expected to change based on whether you're logged in or not, you should test the logged in condition too.  
+**Integration tests** should be written for creating, deleting, viewing and updating resources.  If your functionality is expected to change based on whether you're logged in or not, you should test the logged in condition too.  
 
