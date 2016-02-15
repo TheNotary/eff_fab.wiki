@@ -3,7 +3,10 @@ http://apidock.com/rails/ActionView/Helpers/FormHelper/fields_for
 
 Getting relationships configured correctly to work with the views is a serious pain.  The gist of it is to take care of the following critical points:
 
-* Within the edit form, include `@warrior.items.each do |x|`
+* Within the edit form, use a `f.fields_for :items do |item_fields|` loop (see ref)
+* White list the new nested attributes in the parent's controller
+* Make sure the model will `accept_nested_attributes_for :items`
+* Guhhh... what a pain...
 
 A view might work like below:
 
@@ -12,7 +15,6 @@ A view might work like below:
 <%= simple_form_for([@warrior, @warrior.items]) do |f| %>
   <%= f.error_notification %>
   <%= f.hidden_field :period, value: @fab.period %>
-
 
   <div class="form-inputs">
     <div>Warrior:
