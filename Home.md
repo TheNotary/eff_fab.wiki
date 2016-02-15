@@ -10,7 +10,7 @@ There's going to be overlap of course.  And often in practice, a full stack dev 
 
 * [Rails on the Backend](https://github.com/TheNotary/eff_fab/wiki/Rails-on-the-Backend)
 * [Rails on the Frontend](https://github.com/TheNotary/eff_fab/wiki/Rails-on-the-Frontend)
-
+* [Ruby Debug Cheatsheet](https://github.com/TheNotary/eff_fab/wiki/Ruby-Debug-Cheat-Sheet)
 
 # Rails Cheatsheet
 
