@@ -17,5 +17,7 @@
   * `Fixnum.superclass # => Integer`
 * Find definition of a method on an object say `1`
   * `1.method(:to_s).source_location`
-* Print All interesting methods on an object
+* Print all interesting methods on a class
   * `(Fixnum.public_instance_methods - Object.public_instance_methods).sort`
+* Print all interesting methods on an object
+  * `(my_object.public_methods - Object.public_instance_methods).sort`
