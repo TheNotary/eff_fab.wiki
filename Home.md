@@ -62,3 +62,9 @@ There's going to be overlap of course.  And often in practice, a full stack dev 
 - `spec/factories/*.rb` Factory/ Fixture definitions for easily generating mock test data
 - `features/env.rb` Cucumber's configuration file
 - `features/**/*` Cucumber's functional test locations
+
+## Production Deployment Commands
+
+- `RAILS_ENV=production rake assets:recompile`
+- `RAILS_ENV=production rake db:migrate`
+- `sudo service nginx restart`
