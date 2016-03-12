@@ -6,3 +6,13 @@ Discrete Roles:
 - Styling (HTML must not be changed by ppl messing with the views!!!)
 - Javascript Logic Building
 
+
+Notes on FAB:
+
+It's really hard to keep responsibilities separate between people.  For example:
+
+- The frontend styling frequently will want to play around with the markup, possibly even changing partials
+- The frontent javascript will in some cases need to hit ajax endpoints, thus require commits against an ajax controller (that's fine) but also against the models (a little more messy and merge conflict prone)
+- And the backend is blocked until the frontend html is originally assembled by font end 'styling'.  
+
+I guess concurrent tasks in early game can be to build markup while the database is devised.  Towards the end, it's kind of a mash of just random features.  
