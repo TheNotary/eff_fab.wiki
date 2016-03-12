@@ -16,3 +16,6 @@ It's really hard to keep responsibilities separate between people.  For example:
 - And the backend is blocked until the frontend html is originally assembled by font end 'styling'.  
 
 I guess concurrent tasks in early game can be to build markup while the database is devised.  Towards the end, it's kind of a mash of just random features.  
+
+Also what's odd is the feeling that as a front end person, I'm the only one able to thoroughly conduct a walk through and sanity test the app and then build tickets when I notice failings in functionality.  Grrr... maybe a test writer would be helpful to clear this up.  I haven't done any functional test for the app, especially none hitting the javascript layer.  
+
