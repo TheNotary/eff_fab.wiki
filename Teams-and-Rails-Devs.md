@@ -21,12 +21,14 @@ Also what's odd is the feeling that as a front end person, I'm the only one able
 
 # My Timeline of FAB 
 
+[Infrastructure Ticket](https://redmine.eff.org/issues/8024)
+
 ### Feb 8 - 12 (10% on FAB specifically)
 
 - I wrote/ researched to develop a vagrant script to allow others to work on rails projects easily
 - Did 'overviews' of really technical stuff, must have been with Squiggy?
 - Much time was borrowed by actioncenter research
-- MEETING:  Second meeting was at 2pm 2/12, in the bubble (Hugh, Vivian, Barak, Squiggy, Rob)
+- MEETING:  Second meeting was at 2pm 2/12, in the bubble (Hugh, Vivian, Barak, Squiggy, Rob) [notes](https://etherpad.eff.org/p/R9SRzU8ver)
 - I think Vivian signed on at this point or in the prior week?
 
 ### Feb 15 - 19 (70ish % invested)
@@ -36,14 +38,14 @@ Also what's odd is the feeling that as a front end person, I'm the only one able
 - Some time was borrowed by actioncenter, but not much.  
 - My teaching slowed down here a lot more, I needed to plan ahead better because it turned into me debugging things that I didn't fully understand myself.
 - I think I lost Squiggy mid week here to N&P
-- MEETING: 2/17 (Max, Hugh, Vivian, Barak, Squiggy, Rob)
+- MEETING: 2/17 (Max, Hugh, Vivian, Barak, Squiggy, Rob) [notes](https://etherpad.eff.org/p/R9SRzU8ver)
 
 ### Feb 22 - Feb 26 (40% invested)
 
 - Did FAB frontend
 - Paired with Starchy on server stuff
 - I think I lost Squiggy mid week here to N&P
-- MEETING: 
+- MEETING: 2/24  Really short one I think, scheduled too soon possibly
 
 ### Feb 29 - Mar 4 (20%)
 
